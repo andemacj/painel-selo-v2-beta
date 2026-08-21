@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="pcj-v2-faithful-port pcj-v2-page-home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="assets/img/selo_unicef.png" type="image/png" />
+
+  <title>Monitoramento das Entregas da PCJ | Selo UNICEF</title>
+
+  <script>
+    (function setInitialPcjView() {
+      const hash = window.location.hash.toLowerCase();
+      const monitoring = hash === "#monitoramento-geral" || hash === "#filtros-monitoramento";
+      document.documentElement.classList.add("pcj-v2-exclusive-routing");
+      document.documentElement.dataset.pcjView = monitoring ? "monitoramento" : "home";
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20260618-visual" />
+  <link rel="stylesheet" href="assets/css/camada-canonica-seletiva.css?v=20260718" />
+  <link rel="stylesheet" href="assets/css/rodada-1-ux.css?v=20260718-135547" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-tokens.css?v=20260804-ds2" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-shell.css?v=4ee32762f31a" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-components.css?v=20260811-global-scroll-ux1" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-tables.css?v=20260811-global-scroll-ux1" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-pages.css?v=20260804-ds2" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-responsive.css?v=b4zg1-20260820" />
+  <link rel="stylesheet" href="assets/css/p46-integration.css?v=b4vc-20260818" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-print.css?v=20260805-filter-port" media="print" />
+</head>
+
+<body>
+
+  <a class="pcj-v2-skip-link" href="#hero-title" data-pcj-skip-link>Pular para a apresentação</a>
+
+  <header id="site-header" class="pcj-v2-site-header pcj-v2-integrated-header" data-transition-state="in-hero" data-header-phase="hero">
+    <div class="pcj-v2-site-header-inner">
+      <a class="pcj-v2-brand-lockup" href="index.html" data-pcj-route="home" aria-label="Painel de Acompanhamento do Selo UNICEF — voltar à apresentação">
+        <img src="assets/img/selo_unicef.png" width="3200" height="3200" alt="Selo UNICEF" />
+        <span class="pcj-v2-brand-title">Painel de Acompanhamento<small>do Selo UNICEF</small></span>
+      </a>
+      <nav aria-label="Ambientes analíticos do painel">
+        <ul class="pcj-v2-navigation-list">
+          <li><a class="pcj-v2-nav-link" href="#monitoramento-geral" data-pcj-route="monitoramento">Monitoramento Geral</a></li>
+          <li><a class="pcj-v2-nav-link" href="comparativo-estado.html">Comparativo por Estado</a></li>
+          <li><a class="pcj-v2-nav-link" href="perfil-municipio.html">Perfil do Município</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div id="topo" class="pcj-v2-intro-story" data-pcj-view-panel="home">
+    <div class="pcj-v2-intro-shell">
+      <div class="pcj-v2-integrated-header-placeholder" aria-hidden="true"></div>
+
+      <section class="pcj-v2-hero-stage" aria-labelledby="hero-title">
+        <div class="pcj-v2-hero-atmosphere" aria-hidden="true"></div>
+        <img class="pcj-v2-hero-mandala" src="assets/img/pcj-v2/mandala-mobiliza.png" width="2000" height="2009" alt="" aria-hidden="true" />
+        <div class="pcj-v2-hero-grid">
+          <div class="pcj-v2-hero-copy">
+            <h1 id="hero-title" class="pcj-v2-hero-title" tabindex="-1" aria-label="Acompanhando resultados para transformar vidas.">
+              <span>Acompanhando <em>resultados</em></span>
+              <span>para transformar vidas<span class="pcj-v2-cover-dot">.</span></span>
+            </h1>
+            <span class="pcj-v2-cover-accent" aria-hidden="true"></span>
+            <p class="pcj-v2-hero-lede">Este painel integra atividades, resultados sistêmicos e informações de monitoramento do Selo UNICEF para apoiar o diagnóstico, o acompanhamento e a tomada de decisão dos municípios.</p>
+            <div class="pcj-v2-hero-meta">
+              <span id="hero-update" class="pcj-v2-candidate-pill" role="status">Base local do monitoramento</span>
+              <a class="pcj-v2-hero-entry" href="#monitoramento-geral" data-pcj-route="monitoramento">Explorar o painel <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+
+          <div class="pcj-v2-hero-art" aria-hidden="true">
+            <span class="pcj-v2-hero-orbit pcj-v2-hero-orbit-one"></span>
+            <span class="pcj-v2-hero-orbit pcj-v2-hero-orbit-two"></span>
+            <img class="pcj-v2-hero-students" src="assets/img/pcj-v2/estudantes-hero.png" width="1600" height="1314" alt="" fetchpriority="high" />
+            <img class="pcj-v2-hero-secondary" src="assets/img/pcj-v2/rs3-criancas.png" width="1108" height="1200" alt="" />
+          </div>
+
+          <div class="pcj-v2-capabilities-block">
+            <h2 id="pcj-v2-capabilities-title" class="pcj-v2-capabilities-title">Neste painel você pode</h2>
+            <section class="pcj-v2-capabilities" aria-labelledby="pcj-v2-capabilities-title">
+              <div class="pcj-v2-capabilities-lead" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 39h33M13 35V23h7v12M23 35V15h7v20M33 35V8h7v27" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" /></svg></div>
+              <div class="pcj-v2-capabilities-list">
+                <div class="pcj-v2-capability"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="4" fill="none" stroke="currentColor"/><path d="M17 18h14M17 25h14M17 32h10" fill="none" stroke="currentColor"/></svg><span>Acompanhar as entregas municipais</span></div>
+                <div class="pcj-v2-capability"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6" fill="none" stroke="currentColor"/><path d="M6 39c.8-8 5-12 11-12s10 4 11 12" fill="none" stroke="currentColor"/></svg><span>Monitorar os Resultados Sistêmicos</span></div>
+                <div class="pcj-v2-capability"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 34 17 24l8 6 16-18M7 8v32h34" fill="none" stroke="currentColor"/></svg><span>Analisar padrões e desigualdades</span></div>
+                <div class="pcj-v2-capability"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="27" r="14" fill="none" stroke="currentColor"/><path d="M21 27 39 9" fill="none" stroke="currentColor"/></svg><span>Identificar prioridades de ação</span></div>
+                <div class="pcj-v2-capability"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="14" r="5" fill="none" stroke="currentColor"/><path d="M15 41c.5-9 3.7-14 9-14s8.5 5 9 14" fill="none" stroke="currentColor"/></svg><span>Apoiar a gestão por resultados</span></div>
+              </div>
+            </section>
+          </div>
+
+          <aside class="pcj-v2-snapshot" aria-label="Cobertura do monitoramento">
+            <dl class="pcj-v2-snapshot-grid">
+              <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S10 30 10 19a14 14 0 1 1 28 0c0 11-14 25-14 25Z" fill="none" stroke="currentColor"/></svg><span>Municípios participantes</span></dt><dd>2.277</dd></div>
+              <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m7 12 11-5 12 5 11-5v29l-11 5-12-5-11 5V12Z" fill="none" stroke="currentColor"/></svg><span>UFs envolvidas</span></dt><dd>18</dd></div>
+              <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="4" fill="none" stroke="currentColor"/></svg><span>Atividades monitoradas até o momento</span></dt><dd id="hero-total-activities">—</dd></div>
+              <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12V5Z" fill="none" stroke="currentColor"/></svg><span>Total de entregas até o momento</span></dt><dd id="hero-total-records">—</dd></div>
+              <div class="pcj-v2-snapshot-update"><dt><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="11" width="32" height="29" rx="4" fill="none" stroke="currentColor"/><path d="M15 7v8M33 7v8M8 20h32" fill="none" stroke="currentColor"/></svg><span>Última atualização</span></dt><dd><time data-last-update data-last-update-value-only="true">—</time></dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="pcj-v2-scroll-cue" aria-hidden="true"><span></span><small>Role para investigar</small></div>
+      </section>
+    </div>
+  </div>
+
+  <div id="monitoramento-geral" class="pcj-v2-monitoring-view" data-pcj-view-panel="monitoramento">
+    <div class="pcj-v2-monitoring-header-placeholder" aria-hidden="true"></div>
+
+  <main id="conteudo-principal" class="page-main" tabindex="-1">
+
+    <div class="pcj-v2-chapter-heading">
+      <p class="pcj-v2-chapter-label"><strong>01</strong> Monitoramento Geral</p>
+      <h2>Monitoramento Geral</h2>
+    </div>
+
+    <section id="filtros-monitoramento" class="filters-section" tabindex="-1">
+      <div class="pcj-v2-filters-heading"><h3>Filtros do monitoramento</h3></div>
+      <div class="filter-row">
+
+        <div class="filter-field">
+          <label for="filtro-territorio-geral">Território</label>
+          <select id="filtro-territorio-geral">
+            <option value="">Todos os territórios</option>
+            <option value="TAM">TAM — Território Amazônico</option>
+            <option value="SAB">SAB — Território Semiárido</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filtro-uf-geral">UF</label>
+          <select id="filtro-uf-geral">
+            <option value="">Todas as UFs</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="filtro-resultado">Resultado Sistêmico</label>
+          <select id="filtro-resultado">
+            <option value="">Todos os RS</option>
+          </select>
+        </div>
+
+        <div class="filter-field wide">
+          <label for="filtro-atividade">Atividade</label>
+          <select id="filtro-atividade">
+            <option value="">Selecione uma atividade</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="filter-footer">
+        <p id="mensagem-atividade" class="filter-message">
+          Selecione uma atividade para visualizar a situação dos municípios.
+        </p>
+        <p class="filter-message" data-last-update>Última atualização: não disponível</p>
+
+        <button id="botao-limpar-filtros" type="button" class="text-button">
+          Limpar filtros
+        </button>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+
+      <article class="metric-card metric-sent">
+        <p class="metric-label">Com envio registrado</p>
+
+        <div class="metric-number-row">
+          <strong id="card-enviados">--</strong>
+          <span id="card-enviados-pct">--</span>
+        </div>
+
+        <p id="card-enviados-base">Entregas concluídas + entregas que precisam de correção.</p>
+      </article>
+
+      <article class="metric-card metric-success">
+        <p class="metric-label">Entregas concluídas</p>
+
+        <div class="metric-number-row">
+          <strong id="card-concluidos">--</strong>
+          <span id="card-concluidos-pct">--</span>
+        </div>
+
+        <p>Atividades finalizadas no monitoramento.</p>
+      </article>
+
+      <article class="metric-card metric-warning">
+        <p class="metric-label">Precisam de correção</p>
+
+        <div class="metric-number-row">
+          <strong id="card-ajuste-pendente">--</strong>
+          <span id="card-ajuste-pendente-pct">--</span>
+        </div>
+
+        <p>Entregas enviadas, mas com ajuste pendente.</p>
+      </article>
+
+      <article class="metric-card metric-danger">
+        <p class="metric-label">Ainda não enviadas</p>
+
+        <div class="metric-number-row">
+          <strong id="card-nao-enviados">--</strong>
+          <span id="card-nao-enviados-pct">--</span>
+        </div>
+
+        <p>Municípios sem envio registrado para a atividade.</p>
+      </article>
+
+    </section>
+
+    <section class="charts-grid">
+
+      <article class="panel-card chart-panel chart-panel-large" tabindex="0">
+        <div class="panel-heading">
+          <p class="section-kicker">Situação dos municípios</p>
+          <h3>Quantos municípios estão em cada situação?</h3>
+          <p>
+            Mostra a quantidade de municípios com entrega concluída,
+            correção pendente ou ainda sem envio.
+          </p>
+        </div>
+
+        <div id="grafico-situacao" class="chart-box"></div>
+      </article>
+
+      <article class="panel-card chart-panel" tabindex="0">
+        <div class="panel-heading">
+          <p class="section-kicker">Distribuição das entregas</p>
+          <h3>Percentual por situação</h3>
+          <p>
+            Mostra a participação de cada situação no total de municípios da atividade selecionada.
+          </p>
+        </div>
+
+        <div id="grafico-percentual" class="chart-box chart-box-pie"></div>
+      </article>
+
+    </section>
+
+    <section class="panel-card table-panel">
+
+      <div class="table-heading">
+        <div>
+          <p class="section-kicker">Lista de municípios</p>
+          <h3>Situação dos municípios na atividade selecionada</h3>
+          <p>
+            Consulte os municípios, veja quem já enviou, quem precisa corrigir e quem ainda não enviou.
+          </p>
+        </div>
+
+        <button id="botao-exportar-csv" class="secondary-button" type="button">
+          Exportar CSV
+        </button>
+      </div>
+
+      <div class="table-tools">
+        <input id="busca-tabela" type="text" placeholder="Buscar município" />
+
+        <select id="filtro-prazo-tabela">
+          <option value="">Todas as situações de prazo</option>
+          <option value="No prazo">No prazo</option>
+          <option value="Fora do prazo">Prazo vencido</option>
+          <option value="Sem prazo">Sem prazo</option>
+        </select>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="tabela-municipios" class="monitoring-municipality-table" data-auto-caption="off">
+          <thead>
+            <tr>
+              <th>UF</th>
+              <th>MUNICÍPIO</th>
+              <th>PRAZO LIMITE</th>
+              <th>DATA ENVIO</th>
+              <th>SITUAÇÃO DA ENTREGA</th>
+              <th>AÇÃO RECOMENDADA</th>
+              <th>SITUAÇÃO DO PRAZO</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td colspan="7" class="table-empty">
+                Selecione uma atividade para visualizar os municípios.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <section class="interpretation-note" aria-labelledby="monitoramento-interpretacao-titulo">
+      <div class="interpretation-note__header">
+        <span class="interpretation-note__icon" aria-hidden="true">i</span>
+        <h3 id="monitoramento-interpretacao-titulo">Como interpretar os dados</h3>
+      </div>
+      <ul class="interpretation-note__list">
+        <li><strong>Com envio registrado:</strong> o município já realizou um envio, mesmo que ainda precise fazer algum ajuste.</li>
+        <li><strong>Concluída:</strong> a entrega foi finalizada no monitoramento. <strong>Precisa de correção:</strong> ainda há ajuste ou reenvio pendente.</li>
+        <li><strong>Ainda não enviada:</strong> não há envio registrado para a atividade. Se o prazo já terminou, ela aparecerá como <strong>Prazo vencido</strong>.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- PCJ shared institutional footer v1 -->
+  <footer class="institutional-footer partners-footer" aria-labelledby="partners-footer-title">
+    <h2 id="partners-footer-title" class="sr-only">Marcas institucionais e parceiros do Selo UNICEF</h2>
+    <div class="partners-footer__visual" aria-hidden="true">
+      <img class="partners-footer__background" src="assets/img/Elementos%20visuais/bg%20marcas%2002.png" width="1024" height="1536" alt="" loading="lazy" decoding="async" fetchpriority="low" />
+    </div>
+    <div class="partners-footer__content">
+      <div class="partners-footer__seal">
+        <img src="assets/img/selo_unicef.png" width="3200" height="3200" alt="Selo UNICEF 2025–2028" loading="lazy" decoding="async" />
+      </div>
+      <div class="partners-footer__panel">
+        <div class="partners-footer__groups">
+          <section class="partner-group partner-group--initiative" aria-labelledby="partner-group-initiative">
+            <h3 id="partner-group-initiative">Iniciativa</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--initiative">
+                <img src="assets/img/unicef_cada_crianca_BRANCO.png" width="7597" height="894" alt="UNICEF para cada criança" loading="lazy" decoding="async" />
+              </span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--strategic" aria-labelledby="partner-group-strategic">
+            <h3 id="partner-group-strategic">Parcerias Estratégicas</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/FundacaoVale.png" width="220" height="218" alt="Fundação Vale" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Vale.png" width="220" height="218" alt="Vale" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Profarma.png" width="220" height="218" alt="Grupo Profarma" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Equatorial.png" width="220" height="218" alt="Equatorial Energia" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--rumo"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Rumo.png" width="4000" height="2250" alt="Rumo" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--partnership" aria-labelledby="partner-group-partnership">
+            <h3 id="partner-group-partnership">Parceria</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/RDSaude.png" width="220" height="218" alt="RD Saúde" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--support" aria-labelledby="partner-group-support">
+            <h3 id="partner-group-support">Apoio</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Energisa.png" width="220" height="218" alt="Energisa" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas partner-logo--negative"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Institucionais/consorcioNE.png" width="220" height="218" alt="Consórcio Nordeste" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Institucionais/consorcioAMAZ.png" width="220" height="218" alt="Consórcio Interestadual da Amazônia Legal" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--technical" aria-labelledby="partner-group-technical">
+            <h3 id="partner-group-technical">Parcerias Técnicas</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--apdm"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/APDMCE_0.png" width="2162" height="1938" alt="APDM-CE" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--asserte"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/Logomarca_ASSERTE-2025%20-%20Azul%20-%20transparente%20%281%29.png" width="3421" height="1641" alt="ASSERTE" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--cdjbc"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/CDJBC_0.png" width="4762" height="6690" alt="CDJBC" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--peabiru"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/LOGO%20PEABIRU%20RIGINAL_1.jpg" width="740" height="449" alt="Instituto Peabiru" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--iacu"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/Ia%C3%A7u_logo%20horizontal%20marron.png" width="1363" height="694" alt="Instituto Iaçu" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="assets/vendor/gsap.min.js?v=3.12.5"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js?v=3.12.5"></script>
+  <script src="assets/vendor/lenis.min.js?v=1.1.13"></script>
+  <script src="assets/js/release-data.js?v=76750937f087"></script>
+  <script src="assets/js/score-backbone.js?v=b4k-20260814"></script>
+  <script src="assets/js/last-update-metadata.js?v=20260806-01"></script>
+  <script src="assets/js/p46-integration.js?v=b4za-20260817"></script>
+  <script src="assets/js/p48-integration.js?v=b4vc-20260818"></script>
+  <script src="assets/js/app.js?v=b4zg1-20260820"></script>
+  <script src="assets/js/camada-canonica-seletiva.js?v=20260718"></script>
+  <script src="assets/js/rodada-1-ux.js?v=599ff1711679"></script>
+  <script src="assets/js/pcj-v2-filters.js?v=20260808-filter-scroll"></script>
+  <script src="assets/js/pcj-v2-hero.js?v=20260811-global-scroll-ux1"></script>
+</body>
+</html>

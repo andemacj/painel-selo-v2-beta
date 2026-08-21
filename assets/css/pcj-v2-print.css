@@ -1,0 +1,29 @@
+/*
+ * PCJ faithful port v2 — print layer.
+ * Derived from print.css (SHA-256 1a642871fd0963c62b8b4527da1c83a7e1344944db94a5bb393923031eb62371).
+ * Adaptation: the municipal report and Matrix retain their original print contracts.
+ */
+@media print {
+  .pcj-v2-faithful-port body { color: #000; background: #fff; }
+  .pcj-v2-faithful-port .pcj-v2-intro-story,
+  .pcj-v2-faithful-port .pcj-v2-analytical-header-wrap,
+  .pcj-v2-faithful-port .institutional-footer,
+  .pcj-v2-faithful-port .pcj-v2-matrix-backdrop,
+  .pcj-v2-faithful-port .pcj-v2-skip-link { display: none !important; }
+  .pcj-v2-faithful-port .page-main { width: 100%; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .pcj-v2-faithful-port .pcj-filter__popover,
+  .pcj-v2-faithful-port .pcj-filter__icon { display: none !important; }
+  .pcj-v2-faithful-port .pcj-filter__trigger {
+    display: flex !important;
+    min-height: 0;
+    padding: 2mm;
+    color: #000;
+    background: #fff;
+    border: 1px solid #aaa;
+  }
+  .pcj-v2-faithful-port :where(.metric-card,.panel-card,.table-panel,.heatmap-panel,.filters-section,.perfil-hero,.report-section) { transform: none !important; box-shadow: none !important; backdrop-filter: none !important; break-inside: avoid; }
+  .pcj-v2-faithful-port table { font-size: 8pt; }
+  .pcj-v2-faithful-port thead { display: table-header-group; }
+  .pcj-v2-faithful-port tr { break-inside: avoid; }
+  .pcj-v2-faithful-port a { color: inherit; text-decoration: none; }
+}

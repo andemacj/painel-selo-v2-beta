@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="pcj-v2-faithful-port pcj-v2-page-internal pcj-v2-page-comparativo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="assets/img/selo_unicef.png" type="image/png" />
+
+  <title>Comparativo por Estado | PCJ · Selo UNICEF</title>
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20260618-visual" />
+  <link rel="stylesheet" href="assets/css/camada-canonica-seletiva.css?v=20260718" />
+  <link rel="stylesheet" href="assets/css/rodada-1-ux.css?v=20260718-135547" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-tokens.css?v=20260804-ds2" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-shell.css?v=20260805-exclusive-home-v1" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-components.css?v=20260811-global-scroll-ux1" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-tables.css?v=20260811-global-scroll-ux1" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-pages.css?v=b4zg3-20260820" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-responsive.css?v=b4zg1-20260820" />
+  <link rel="stylesheet" href="assets/css/p46-integration.css?v=b4vc-20260818" />
+  <link rel="stylesheet" href="assets/css/pcj-v2-print.css?v=20260805-filter-port" media="print" />
+</head>
+
+<body>
+
+  <a class="pcj-v2-skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <div class="pcj-v2-analytical-header-wrap">
+    <header id="site-header" class="pcj-v2-site-header pcj-v2-analytical-header">
+      <div class="pcj-v2-site-header-inner">
+        <a class="pcj-v2-brand-lockup" href="index.html" aria-label="Página inicial do Painel de Acompanhamento do Selo UNICEF">
+          <img src="assets/img/selo_unicef.png" width="3200" height="3200" alt="Selo UNICEF" />
+          <span class="pcj-v2-brand-title">Painel de Acompanhamento<small>do Selo UNICEF</small></span>
+        </a>
+        <nav aria-label="Ambientes analíticos do painel"><ul class="pcj-v2-navigation-list">
+          <li><a class="pcj-v2-nav-link" href="index.html#monitoramento-geral">Monitoramento Geral</a></li>
+          <li><a class="pcj-v2-nav-link" href="comparativo-estado.html" aria-current="page">Comparativo por Estado</a></li>
+          <li><a class="pcj-v2-nav-link" href="perfil-municipio.html">Perfil do Município</a></li>
+        </ul></nav>
+      </div>
+    </header>
+  </div>
+
+  <main id="conteudo-principal" class="page-main" tabindex="-1">
+
+    <section class="pcj-v2-page-intro">
+      <p class="pcj-v2-chapter-label"><strong>02</strong> Comparativo por Estado</p>
+
+      <div class="intro-grid intro-grid-clean">
+        <div>
+          <h2>Quais estados avançam mais e onde a ação técnica deve ser priorizada?</h2>
+          <p>
+            Use esta página para comparar os estados e identificar onde as entregas estão avançando
+            e onde ainda há mais pendências.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-section">
+      <div class="pcj-v2-filters-heading"><h3>Filtros do comparativo</h3></div>
+      <div class="filter-row filter-row-comparativo">
+
+        <div class="filter-field">
+          <label for="comparativo-territorio">Território</label>
+          <select id="comparativo-territorio">
+            <option value="">Todos os territórios</option>
+            <option value="TAM">TAM — Território Amazônico</option>
+            <option value="SAB">SAB — Território Semiárido</option>
+            <option value="AMBOS">Ambos — SAB e TAM</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="comparativo-rs">Resultado Sistêmico</label>
+          <select id="comparativo-rs">
+            <option value="">Todos os RS</option>
+          </select>
+        </div>
+
+        <div class="filter-field wide">
+          <label for="comparativo-atividade">Atividade</label>
+          <select id="comparativo-atividade">
+            <option value="">Todas as atividades</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="comparativo-prazo">Situação do prazo</label>
+          <select id="comparativo-prazo">
+            <option value="">Todas as situações de prazo</option>
+            <option value="No prazo">No prazo</option>
+            <option value="Fora do prazo">Prazo vencido</option>
+            <option value="Sem prazo">Sem prazo</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="filter-footer">
+        <p id="comparativo-mensagem" class="filter-message">
+          Carregando dados do comparativo estadual.
+        </p>
+        <p class="filter-message" data-last-update>Última atualização: não disponível</p>
+
+        <button id="comparativo-limpar" type="button" class="text-button">
+          Limpar filtros
+        </button>
+      </div>
+    </section>
+
+    <section class="cards-grid cards-grid-comparativo">
+
+      <article class="metric-card metric-success">
+        <p class="metric-label">Estado com mais envios</p>
+        <div class="metric-number-row compact">
+          <strong id="card-melhor-uf">--</strong>
+        </div>
+        <p id="card-melhor-texto">Estado com maior percentual de envio registrado.</p>
+      </article>
+
+      <article class="metric-card metric-danger">
+        <p class="metric-label">Estado que mais precisa de apoio</p>
+        <div class="metric-number-row compact">
+          <strong id="card-prioritario-uf">--</strong>
+        </div>
+        <p id="card-prioritario-texto">Estado com menor percentual de envio registrado.</p>
+      </article>
+
+      <article class="metric-card metric-warning">
+        <p class="metric-label">Mais correções pendentes</p>
+        <div class="metric-number-row compact">
+          <strong id="card-gargalo-uf">--</strong>
+        </div>
+        <p id="card-gargalo-texto">Estado com mais atividades que precisam de correção.</p>
+      </article>
+
+      <article class="metric-card metric-sent">
+        <p class="metric-label">Envio médio dos estados</p>
+        <div class="metric-number-row">
+          <strong id="card-media-envio">--</strong>
+        </div>
+        <p>Média de atividades com envio registrado entre os estados selecionados.</p>
+      </article>
+
+      <article class="metric-card metric-danger">
+        <p class="metric-label">Atividades que precisam de ação</p>
+        <div class="metric-number-row">
+          <strong id="card-acao-necessaria">--</strong>
+        </div>
+        <p>Atividades ainda não enviadas, com correção pendente ou retiradas.</p>
+      </article>
+
+    </section>
+
+    <section class="charts-grid">
+
+      <article class="panel-card chart-panel chart-panel-large" tabindex="0">
+        <div class="panel-heading">
+          <p class="section-kicker">Ranking dos estados</p>
+          <h3>Estados com mais atividades enviadas</h3>
+          <p>Percentual de atividades com envio registrado: concluídas ou precisando de correção.</p>
+        </div>
+
+        <div id="grafico-ranking-uf" class="chart-box chart-box-ranking"></div>
+      </article>
+
+      <article class="panel-card chart-panel" tabindex="0">
+        <div class="panel-heading">
+          <p class="section-kicker">Situação das entregas</p>
+          <h3>Como estão as atividades em cada estado</h3>
+          <p>
+            Mostra a proporção de atividades concluídas, precisando de correção,
+            ainda não enviadas ou retiradas.
+          </p>
+        </div>
+
+        <div id="grafico-composicao-uf" class="chart-box chart-box-ranking"></div>
+      </article>
+
+    </section>
+
+    <section id="painel-heatmap" class="panel-card heatmap-panel" tabindex="0">
+
+      <div class="table-heading heatmap-heading">
+        <div>
+          <p class="section-kicker">Quadro comparativo por atividade</p>
+          <h3>Percentual de envio registrado por atividade e UF</h3>
+          <p>
+            Cada célula mostra o percentual de municípios com envio registrado naquela atividade.
+            Envios registrados incluem atividades concluídas e atividades que ainda precisam de correção.
+          </p>
+
+          <div id="heatmap-recorte-label" class="heatmap-recorte-label">
+            Recorte exibido: todos os territórios — SAB e TAM
+          </div>
+        </div>
+
+        <div class="heatmap-actions">
+          <button id="botao-destaque-heatmap" type="button" class="heatmap-focus-button"
+            aria-haspopup="dialog" aria-controls="comparison-focus-dialog" aria-expanded="false">
+            Ver em destaque
+          </button>
+
+          <button id="botao-exportar-heatmap" type="button" class="secondary-button">
+            Exportar CSV
+          </button>
+        </div>
+      </div>
+
+      <div class="heatmap-legend">
+        <span class="legend-title">Intensidade do envio</span>
+
+        <div class="heatmap-legend-scale">
+          <span class="heatmap-legend-item heatmap-n0">0%</span>
+          <span class="heatmap-legend-item heatmap-n1">1–24,9%</span>
+          <span class="heatmap-legend-item heatmap-n2">25–49,9%</span>
+          <span class="heatmap-legend-item heatmap-n3">50–69,9%</span>
+          <span class="heatmap-legend-item heatmap-n4">70–89,9%</span>
+          <span class="heatmap-legend-item heatmap-n5">90–100%</span>
+        </div>
+      </div>
+
+      <div id="heatmap-comparativo" class="heatmap-wrapper">
+        <div class="table-empty">
+          Carregando quadro comparativo por atividade.
+        </div>
+      </div>
+
+      <p class="heatmap-scroll-note">
+        ↔ Arraste ou use a rolagem horizontal para visualizar todos os estados.
+      </p>
+
+    </section>
+
+    <section class="panel-card table-panel">
+
+      <div class="table-heading">
+        <div>
+          <p class="section-kicker">Resumo dos estados</p>
+          <h3>Números detalhados por UF</h3>
+          <p>
+            Consulte os totais de atividades disponíveis, envios registrados,
+            entregas concluídas, correções pendentes e atividades ainda não enviadas em cada estado.
+          </p>
+        </div>
+
+        <button id="comparativo-exportar-csv" class="secondary-button" type="button">
+          Exportar CSV
+        </button>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="tabela-comparativo-estados">
+          <thead>
+            <tr>
+              <th>Território</th>
+              <th>Estado / UF</th>
+              <th id="comparativo-label-total">Atividades municipais</th>
+              <th>Com envio registrado</th>
+              <th>Concluídas</th>
+              <th>Precisam de correção</th>
+              <th>Ainda não enviadas</th>
+              <th>Retiradas</th>
+              <th>% com envio</th>
+              <th>% concluídas</th>
+              <th>% com ação necessária</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td colspan="12" class="table-empty">
+                Carregando comparativo estadual.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="drilldown-estado" class="drilldown-panel is-hidden">
+        <div class="drilldown-heading">
+          <div>
+            <p class="section-kicker">Detalhamento estadual</p>
+            <h3 id="drilldown-titulo">UF selecionada</h3>
+            <p id="drilldown-texto">
+              Selecione uma UF na tabela para visualizar opções de aprofundamento.
+            </p>
+          </div>
+
+          <button id="drilldown-fechar" type="button" class="text-button">
+            Fechar painel
+          </button>
+        </div>
+
+        <div class="drilldown-actions">
+          <a id="drilldown-monitoramento" href="index.html" class="drilldown-card">
+            <span>Aplicar no Monitoramento Geral</span>
+            <p>Ir para a página principal e acompanhar os municípios da UF selecionada.</p>
+          </a>
+
+          <a id="drilldown-perfil" href="perfil-municipio.html" class="drilldown-card">
+            <span>Ver Perfil do Município</span>
+            <p>Acessar a consulta individual dos municípios participantes.</p>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="interpretation-note" aria-labelledby="comparativo-interpretacao-titulo">
+      <div class="interpretation-note__header">
+        <span class="interpretation-note__icon" aria-hidden="true">i</span>
+        <h3 id="comparativo-interpretacao-titulo">Como interpretar os dados</h3>
+      </div>
+      <ul class="interpretation-note__list">
+        <li>Os percentuais mostram a proporção de municípios com <strong>envio registrado</strong> em cada atividade.</li>
+        <li>Um envio registrado pode estar <strong>concluído</strong> ou ainda <strong>precisar de correção</strong>.</li>
+        <li>No <strong>Eixo 1 do RS4</strong>, o município é contado uma única vez quando cumpre pelo menos uma das atividades válidas do eixo.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- PCJ shared institutional footer v1 -->
+  <footer class="institutional-footer partners-footer" aria-labelledby="partners-footer-title">
+    <h2 id="partners-footer-title" class="sr-only">Marcas institucionais e parceiros do Selo UNICEF</h2>
+    <div class="partners-footer__visual" aria-hidden="true">
+      <img class="partners-footer__background" src="assets/img/Elementos%20visuais/bg%20marcas%2002.png" width="1024" height="1536" alt="" loading="lazy" decoding="async" fetchpriority="low" />
+    </div>
+    <div class="partners-footer__content">
+      <div class="partners-footer__seal">
+        <img src="assets/img/selo_unicef.png" width="3200" height="3200" alt="Selo UNICEF 2025–2028" loading="lazy" decoding="async" />
+      </div>
+      <div class="partners-footer__panel">
+        <div class="partners-footer__groups">
+          <section class="partner-group partner-group--initiative" aria-labelledby="partner-group-initiative">
+            <h3 id="partner-group-initiative">Iniciativa</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--initiative">
+                <img src="assets/img/unicef_cada_crianca_BRANCO.png" width="7597" height="894" alt="UNICEF para cada criança" loading="lazy" decoding="async" />
+              </span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--strategic" aria-labelledby="partner-group-strategic">
+            <h3 id="partner-group-strategic">Parcerias Estratégicas</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/FundacaoVale.png" width="220" height="218" alt="Fundação Vale" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Vale.png" width="220" height="218" alt="Vale" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Profarma.png" width="220" height="218" alt="Grupo Profarma" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Equatorial.png" width="220" height="218" alt="Equatorial Energia" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--rumo"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Rumo.png" width="4000" height="2250" alt="Rumo" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--partnership" aria-labelledby="partner-group-partnership">
+            <h3 id="partner-group-partnership">Parceria</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/RDSaude.png" width="220" height="218" alt="RD Saúde" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--support" aria-labelledby="partner-group-support">
+            <h3 id="partner-group-support">Apoio</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Corporativos/Energisa.png" width="220" height="218" alt="Energisa" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas partner-logo--negative"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Institucionais/consorcioNE.png" width="220" height="218" alt="Consórcio Nordeste" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--canvas"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Institucionais/consorcioAMAZ.png" width="220" height="218" alt="Consórcio Interestadual da Amazônia Legal" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+
+          <section class="partner-group partner-group--technical" aria-labelledby="partner-group-technical">
+            <h3 id="partner-group-technical">Parcerias Técnicas</h3>
+            <div class="partner-logo-list">
+              <span class="partner-logo partner-logo--apdm"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/APDMCE_0.png" width="2162" height="1938" alt="APDM-CE" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--asserte"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/Logomarca_ASSERTE-2025%20-%20Azul%20-%20transparente%20%281%29.png" width="3421" height="1641" alt="ASSERTE" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--cdjbc"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/CDJBC_0.png" width="4762" height="6690" alt="CDJBC" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--peabiru"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/LOGO%20PEABIRU%20RIGINAL_1.jpg" width="740" height="449" alt="Instituto Peabiru" loading="lazy" decoding="async" /></span>
+              <span class="partner-logo partner-logo--iacu"><img src="assets/img/Marcas%20de%20Parceiros/arquivos/Implementa%C3%A7%C3%A3o/Ia%C3%A7u_logo%20horizontal%20marron.png" width="1363" height="694" alt="Instituto Iaçu" loading="lazy" decoding="async" /></span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="assets/js/release-data.js?v=76750937f087"></script>
+  <script src="assets/js/score-backbone.js?v=b4k-20260814"></script>
+  <script src="assets/js/last-update-metadata.js?v=20260806-01"></script>
+  <script src="assets/js/p46-integration.js?v=b4za-20260817"></script>
+  <script src="assets/js/p48-integration.js?v=b4vc-20260818"></script>
+  <script src="assets/js/comparativo-estado.js?v=b4zg3-20260820"></script>
+  <script src="assets/js/camada-canonica-seletiva.js?v=20260718"></script>
+  <script src="assets/js/rodada-1-ux.js?v=599ff1711679"></script>
+  <script src="assets/js/pcj-v2-filters.js?v=20260808-filter-scroll"></script>
+  <script src="assets/js/pcj-v2-hero.js?v=20260811-global-scroll-ux1"></script>
+</body>
+</html>

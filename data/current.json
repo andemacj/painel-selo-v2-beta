@@ -1,0 +1,23 @@
+{
+  "consumer_id": "painel_selo",
+  "release_id": "d260821_876880",
+  "manifest": "releases/d260821_876880/manifest.json",
+  "activated_at": "2026-08-21T11:13:00+00:00",
+  "frontend_minimum": "1.0.0",
+  "contract_version": "1.2.0-b4vd",
+  "files": {
+    "data/comparativo_municipio_atividade.json": "releases/d260821_876880/marts/public/data/comparativo_municipio_atividade.json",
+    "data/dim_municipios.json": "releases/d260821_876880/marts/public/data/dim_municipios.json",
+    "data/fato_municipio_atividade_pontuada.json": "releases/d260821_876880/marts/public/data/fato_municipio_atividade_pontuada.json",
+    "data/p46_metadata.json": "releases/d260821_876880/marts/public/data/p46_metadata.json",
+    "data/p46_monitoramento.json": "releases/d260821_876880/marts/public/data/p46_monitoramento.json",
+    "data/perfil_municipio_eixo1_detalhes.json": "releases/d260821_876880/marts/public/data/perfil_municipio_eixo1_detalhes.json",
+    "data/contrato_atividades_pontuacao.json": "releases/d260821_876880/contracts/contrato_atividades_pontuacao.json",
+    "data/p48_metadata.json": "releases/d260821_876880/marts/public/data/p48_metadata.json",
+    "data/p48_monitoramento.json": "releases/d260821_876880/marts/public/data/p48_monitoramento.json"
+  },
+  "enforce_release_closure": true,
+  "local_activation": true,
+  "external_publication": true,
+  "update_mode": "STATIC_BETA_SNAPSHOT"
+}

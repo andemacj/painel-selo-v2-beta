@@ -1,0 +1,212 @@
+/* PCJ v2 — shared tabular language; tables keep crisp text and never scale. */
+.pcj-v2-faithful-port .table-panel,
+.pcj-v2-faithful-port .heatmap-panel,
+.pcj-v2-faithful-port .perfil-activity-section {
+  position: relative;
+  padding: 16px;
+  background: var(--pcj-v2-paper);
+  border: 1px solid rgba(8, 47, 73, .11);
+  border-radius: 11px;
+  box-shadow: 0 6px 18px rgba(8, 47, 73, .05);
+}
+
+.pcj-v2-faithful-port :where(.scroll-region--vertical, .scroll-region--both),
+.pcj-v2-faithful-port .table-wrapper {
+  overflow: auto;
+  overscroll-behavior-x: contain;
+  overscroll-behavior-y: auto;
+  scrollbar-gutter: stable;
+  border: 1px solid rgba(8, 47, 73, .1);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.pcj-v2-faithful-port :where(.scroll-region--horizontal, .perfil-activity-table-wrapper, .heatmap-wrapper) {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  overscroll-behavior-y: auto;
+  scrollbar-gutter: stable;
+  border: 1px solid rgba(8, 47, 73, .1);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.pcj-v2-faithful-port table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--pcj-v2-ink);
+  font-size: 9px;
+}
+
+.pcj-v2-faithful-port thead {
+  color: var(--pcj-v2-blue-900);
+  background: color-mix(in srgb, var(--pcj-v2-sky-100) 58%, #fff);
+}
+
+.pcj-v2-faithful-port th {
+  padding: 8px 7px;
+  border-bottom: 1px solid rgba(8, 47, 73, .14);
+  font-size: 8.2px;
+  font-weight: 800;
+  letter-spacing: .035em;
+  text-align: left;
+}
+
+.pcj-v2-faithful-port td {
+  padding: 8px 7px;
+  border-bottom: 1px solid rgba(8, 47, 73, .075);
+  line-height: 1.25;
+  vertical-align: top;
+}
+
+/* Perfil municipal: escala alinhada Ã  linguagem tabular compartilhada. */
+.pcj-v2-faithful-port .perfil-activity-table { font-size: 9px; }
+
+.pcj-v2-faithful-port .perfil-activity-table th {
+  padding: 8px;
+  font-size: 8.2px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pcj-v2-faithful-port .perfil-activity-table td {
+  padding: 7px 8px;
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+/* Monitoramento Geral: mesma densidade do Perfil, com colunas intrínsecas. */
+.pcj-v2-faithful-port #tabela-municipios {
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  table-layout: auto;
+  font-size: 9px;
+}
+
+.pcj-v2-faithful-port #tabela-municipios th {
+  padding: 8px;
+  font-size: 8.2px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.pcj-v2-faithful-port #tabela-municipios td {
+  padding: 7px 8px;
+  line-height: 1.3;
+  vertical-align: middle;
+}
+
+.pcj-v2-faithful-port #tabela-municipios :where(
+  th:nth-child(1),
+  th:nth-child(3),
+  th:nth-child(4),
+  .monitoring-cell-uf,
+  .monitoring-cell-date
+) {
+  white-space: nowrap;
+}
+
+.pcj-v2-faithful-port #tabela-municipios :where(
+  .monitoring-cell-municipio,
+  .monitoring-cell-status,
+  .monitoring-cell-action,
+  .monitoring-cell-deadline-status
+) {
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.pcj-v2-faithful-port .perfil-atividade-title {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pcj-v2-faithful-port .perfil-atividade-desc {
+  display: block;
+  max-width: 300px;
+  margin-top: 2px;
+  overflow: hidden;
+  color: var(--pcj-v2-muted);
+  font-size: 8.8px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pcj-v2-faithful-port :where(.perfil-prazo, .perfil-data-entrega) {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pcj-v2-faithful-port .perfil-status-pill {
+  min-height: 20px;
+  padding: 3px 7px;
+  font-size: 7.8px;
+}
+
+.pcj-v2-faithful-port .perfil-pontuacao-cell {
+  min-width: 52px;
+  min-height: 21px;
+  padding: 3px 7px;
+  font-size: 8.2px;
+}
+
+.pcj-v2-faithful-port .perfil-rs-badge {
+  min-width: 34px;
+  min-height: 20px;
+  padding: 3px 7px;
+  color: #fff;
+  border-color: rgba(255, 255, 255, .24);
+  border-radius: 999px;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.pcj-v2-faithful-port .perfil-rs-badge--participacao {
+  flex-direction: column;
+  width: 92px;
+  min-height: 30px;
+  padding: 4px 8px;
+  font-size: 7.6px;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.pcj-v2-faithful-port .perfil-rs-badge--participacao > span { display: block; }
+
+.pcj-v2-faithful-port .perfil-activity-table-wide th:nth-child(1),
+.pcj-v2-faithful-port .perfil-activity-table-wide td:nth-child(1) {
+  width: 104px;
+  min-width: 104px;
+}
+
+.pcj-v2-faithful-port .perfil-activity-table-wide th:nth-child(2),
+.pcj-v2-faithful-port .perfil-activity-table-wide td:nth-child(2) { width: 298px; }
+
+.pcj-v2-faithful-port tbody tr:nth-child(even) { background: rgba(223, 243, 251, .18); }
+.pcj-v2-faithful-port tbody tr:hover { background: rgba(28, 171, 226, .08); }
+.pcj-v2-faithful-port tbody tr:last-child td { border-bottom: 0; }
+
+.pcj-v2-faithful-port .heatmap-panel td:first-child { max-width: 240px; }
+.pcj-v2-faithful-port .heatmap-panel td:first-child strong { display: block; color: var(--pcj-v2-blue-900); font-size: 9px; }
+.pcj-v2-faithful-port .heatmap-panel td:first-child small { display: block; margin-top: 2px; color: var(--pcj-v2-muted); font-size: 7.8px; line-height: 1.25; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .pcj-v2-faithful-port :where(.table-panel, .heatmap-panel, .perfil-activity-section) {
+    transform-origin: center;
+    transition: transform 340ms cubic-bezier(.16, 1, .3, 1), box-shadow 340ms cubic-bezier(.16, 1, .3, 1);
+  }
+
+  .pcj-v2-faithful-port :where(.table-panel, .heatmap-panel, .perfil-activity-section):is(:hover, :focus-within) {
+    box-shadow: 0 13px 28px rgba(8, 47, 73, .085);
+    transform: translateY(-4px);
+  }
+}
