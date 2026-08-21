@@ -19,14 +19,6 @@
 .pcj-v2-faithful-port.pcj-v2-page-home .page-main { margin-top: var(--pcj-v2-shell-gap); }
 
 .pcj-v2-faithful-port .pcj-v2-chapter-heading { margin: 0 0 16px; }
-.pcj-v2-faithful-port .canonical-staging-banner { margin: 0 0 16px; padding: 13px; border-radius: 11px; box-shadow: none; }
-.pcj-v2-faithful-port .canonical-staging-banner__head { gap: 8px; padding-bottom: 8px; font-size: 9px; }
-.pcj-v2-faithful-port .canonical-staging-banner__grid { gap: 8px; }
-.pcj-v2-faithful-port .canonical-staging-card { min-height: 54px; padding: 9px; border-radius: 8px; }
-.pcj-v2-faithful-port .canonical-staging-card span,
-.pcj-v2-faithful-port .canonical-staging-pill { font-size: 8px; }
-.pcj-v2-faithful-port .canonical-staging-card strong { font-size: 9px; }
-.pcj-v2-faithful-port .canonical-staging-banner__legend { gap: 6px; margin-top: 8px; }
 .pcj-v2-faithful-port .pcj-v2-chapter-label { margin: 0 0 4px; color: var(--pcj-v2-blue-700); font-size: 8.5px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
 .pcj-v2-faithful-port .pcj-v2-chapter-label strong { margin-right: 6px; color: var(--pcj-v2-orange); font-family: var(--pcj-v2-font-display); font-size: 13px; }
 .pcj-v2-faithful-port .pcj-v2-chapter-heading h2 { margin: 0; color: var(--pcj-v2-blue-900); font-family: var(--pcj-v2-font-display); font-size: 22px; font-weight: 500; line-height: 1.08; letter-spacing: -.025em; }

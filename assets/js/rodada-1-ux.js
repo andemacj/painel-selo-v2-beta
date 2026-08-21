@@ -20,12 +20,6 @@
   function ordenarSelects(){
     $$('select').forEach(s=>{if(/atividade|resultado|\brs\b|municipio/.test(s.id)){const opts=Array.from(s.options);const head=opts.filter(o=>!o.value||/todas|todos|selecione/i.test(o.textContent));const rest=opts.filter(o=>!head.includes(o)).sort((a,b)=>natural.compare(a.textContent,b.textContent));[...head,...rest].forEach(o=>s.append(o));}});
   }
-  function marcarAtualizacao(){
-    const main=$('main'); if(!main||$('.ux-update-strip'))return;
-    const strip=document.createElement('div');strip.className='ux-update-strip report-no-print';strip.setAttribute('aria-label','Informações da versão');
-    strip.innerHTML='<span class="ux-badge">Dados: versão estável publicada</span><span class="ux-badge" title="Identificador técnico desta prévia">Prévia UX em staging</span>';
-    main.prepend(strip);
-  }
   function melhorarMensagens(){
     $$('[id*="mensagem"],.filter-message').forEach(el=>{el.setAttribute('aria-live','polite');});
     window.addEventListener('unhandledrejection',()=>{const el=$('[id*="mensagem"]');if(el){el.textContent='Não foi possível carregar estes dados agora. Atualize a página e tente novamente.';el.classList.add('error-state');el.setAttribute('role','alert');}});
@@ -87,6 +81,6 @@
     const out=$('#relatorio-conteudo,.report-output,.report-document');if(!out)return;out.setAttribute('aria-live','polite');
     const obs=new MutationObserver(()=>{$$('.report-section').forEach(s=>{if(/resultado sist[eê]mico/i.test(s.textContent))s.classList.add('rs-section');});});obs.observe(out,{childList:true,subtree:true});
   }
-  function init(){document.documentElement.lang='pt-BR';marcarNavegacao();acrescentarTerritorio();configurarTerritoriosExtras();normalizarTextos();ordenarSelects();marcarAtualizacao();melhorarMensagens();marcarRelatorio();corrigirMojibakeVisivel();let pendente=false;new MutationObserver(ms=>{if(pendente)return;pendente=true;requestAnimationFrame(()=>{ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1)corrigirMojibakeVisivel(n);else if(n.nodeType===3&&n.nodeValue.includes('�'))n.nodeValue=textoSeguro(n.nodeValue);}));pendente=false;});}).observe(document.body,{childList:true,subtree:true});document.body.dataset.uxRunId=RUN_ID;}
+  function init(){document.documentElement.lang='pt-BR';marcarNavegacao();acrescentarTerritorio();configurarTerritoriosExtras();normalizarTextos();ordenarSelects();melhorarMensagens();marcarRelatorio();corrigirMojibakeVisivel();let pendente=false;new MutationObserver(ms=>{if(pendente)return;pendente=true;requestAnimationFrame(()=>{ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1)corrigirMojibakeVisivel(n);else if(n.nodeType===3&&n.nodeValue.includes('�'))n.nodeValue=textoSeguro(n.nodeValue);}));pendente=false;});}).observe(document.body,{childList:true,subtree:true});document.body.dataset.uxRunId=RUN_ID;}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();

@@ -111,11 +111,6 @@
     return mode === MODES.MONITORING ? `${base}#monitoramento-geral` : base;
   }
 
-  function relocateCanonicalBanner() {
-    const banner = document.querySelector(".canonical-staging-banner");
-    if (banner && main && banner.parentElement !== main) main.insertBefore(banner, main.firstChild);
-  }
-
   function updateReleaseLabel() {
     const target = document.querySelector("#hero-update");
     if (!target) return;
@@ -427,7 +422,6 @@
   }
 
   function initialize() {
-    relocateCanonicalBanner();
     updateReleaseLabel();
 
     if (!story || !homeView || !monitoringView || !header) {
