@@ -1,41 +1,104 @@
 {
   "schema": "pcj.github.three-panels.v1",
-  "publication_authorized_on": "2026-11-15",
-  "source_delivery_utc": "20261114T192148Z",
-  "sisab_snapshot_sha256": "c1aaa7a778698f38044b422e0d4711dcd58b1b2b2393455c3e03a46350c16f16",
-  "source_years": [
-    2025,
-    2026
+  "publication_authorized_on": "2026-12-04",
+  "mode": "MANUAL",
+  "data_reference_on": "2026-12-04",
+  "source_delivery_utc": "20261204T210329Z",
+  "generated_at": "2026-12-04T21:15:13.589630+00:00",
+  "common_snapshot_sha256": "c54de13e1d3ff6c4a1d05104bd740c0c5021a5f4437daf490c1d80e43e89f180",
+  "municipalities": 2277,
+  "sources": [
+    {
+      "label": "PESQUISA 44",
+      "observed_at": "2026-12-04T15:37:26-03:00",
+      "reference": null
+    },
+    {
+      "label": "PESQUISA 45",
+      "observed_at": "2026-12-04T08:05:57-03:00",
+      "reference": null
+    },
+    {
+      "label": "PESQUISA 46",
+      "observed_at": "2026-12-04T08:30:01-03:00",
+      "reference": null
+    },
+    {
+      "label": "PESQUISA 48",
+      "observed_at": "2026-12-04T08:32:00-03:00",
+      "reference": null
+    },
+    {
+      "label": "PCJ",
+      "observed_at": "2026-12-04T18:53:07.893873+00:00",
+      "reference": null
+    },
+    {
+      "label": "BAE",
+      "observed_at": "2026-12-04T18:13:33.191637+00:00",
+      "reference": "2026-12-03"
+    },
+    {
+      "label": "SISAB 2025",
+      "observed_at": "2026-12-04T11:53:22.467767+00:00",
+      "reference": "jan–dez/2025"
+    },
+    {
+      "label": "SISAB 2026",
+      "observed_at": "2026-12-04T11:53:26.412256+00:00",
+      "reference": "jan–out/2026"
+    },
+    {
+      "label": "FORMULÁRIO 4.8",
+      "observed_at": "2026-12-04T17:32:10.484Z",
+      "reference": null
+    },
+    {
+      "label": "AVA (5 cursos)",
+      "observed_at": "2026-12-04T11:51:57+00:00",
+      "reference": null
+    },
+    {
+      "label": "PCJ · locais de envio da 4.8",
+      "observed_at": "2026-12-04T07:44:04-03:00",
+      "reference": null
+    },
+    {
+      "label": "NUCAs",
+      "observed_at": "2026-12-04T15:41:16+00:00",
+      "reference": null
+    },
+    {
+      "label": "PESQUISA 49",
+      "observed_at": "2026-12-04T15:15:45-03:00",
+      "reference": null
+    }
   ],
+  "mobile_desktop_checks": 12,
+  "pcj_municipal_links": 113,
+  "pcj_unresolved_records": 97,
   "products": [
     {
       "product": "perfil",
       "file": "painel_situacao_municipio.html",
-      "sha256": "4e3bd4fe47ebbd95109699f8ce23bddab2e032fd5773031fe984a281448303bb",
-      "bytes": 16952723,
-      "reference_sha256": "4e3bd4fe47ebbd95109699f8ce23bddab2e032fd5773031fe984a281448303bb",
-      "bytes_equal_to_validated_delivery": true
+      "sha256": "944653dd9890500c8b506318ae09d30586122a696493798f47ce2b1c85bc7e48",
+      "bytes": 19260835
     },
     {
       "product": "monitoramento",
       "file": "painel_acompanhamento_atividades.html",
-      "sha256": "2dd9dd74616a724a88c8a6d97af73961f64e9763ce04421fbef6eee9c46c8a87",
-      "bytes": 15066187,
-      "reference_sha256": "2dd9dd74616a724a88c8a6d97af73961f64e9763ce04421fbef6eee9c46c8a87",
-      "bytes_equal_to_validated_delivery": true
+      "sha256": "df48fae02a97ca11a2dd8434db142f7336ef940d4285be8b4b62b532a639a01b",
+      "bytes": 17353235
     },
     {
       "product": "comparativo",
       "file": "painel_comparativo_estados.html",
-      "sha256": "9610a852738069c3f51ac66703373031788fbb0350f0973b5c3a11946de0f6c0",
-      "bytes": 13579220,
-      "reference_sha256": "9610a852738069c3f51ac66703373031788fbb0350f0973b5c3a11946de0f6c0",
-      "bytes_equal_to_validated_delivery": true
+      "sha256": "febabf89a4dc003b6863482a611965c7a4a709e1fd353a33c21d7f9e92bf7d12",
+      "bytes": 15977022
     }
   ],
   "static_publication": true,
   "local_source_refresh_automatically_publishes": false,
   "human_acceptance": "PENDING",
-  "institutional_homologation": "NOT_GRANTED_BY_PUBLICATION",
-  "performance_holds": "PRESERVED"
+  "institutional_homologation": "PENDING"
 }
